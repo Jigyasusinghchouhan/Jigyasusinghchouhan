@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Jigyasu Singh Chouhan, DevOps, Platform and SRE engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f19"/><stop offset="0.55" stop-color="#2a1458"/><stop offset="1" stop-color="#0e4a5c"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#00f5d4"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+<clipPath id="type"><rect x="0" y="150" height="40" width="0"><animate attributeName="width" values="0;494;494;0" keyTimes="0;0.35;0.9;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="r"><rect width="1000" height="220" rx="18"/></clipPath>
+</defs>
+<style>
+.wave{animation:drift 14s linear infinite}.wave2{animation:drift 22s linear infinite reverse}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+.dot{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Courier New',monospace}
+</style>
+<g clip-path="url(#r)">
+<rect width="1000" height="220" fill="url(#bg)"/>
+<g class="dot" fill="#fff"><circle cx="80" cy="40" r="2"/><circle cx="260" cy="26" r="1.5" style="animation-delay:.6s"/><circle cx="520" cy="48" r="2" style="animation-delay:1.2s"/><circle cx="760" cy="30" r="1.5" style="animation-delay:1.8s"/><circle cx="930" cy="60" r="2" style="animation-delay:2.2s"/></g>
+<g class="wave2" opacity=".25"><path d="M0 190 Q125 150 250 190 T500 190 T750 190 T1000 190 T1250 190 T1500 190 V220 H0Z" fill="#00f5d4"/></g>
+<g class="wave" opacity=".35"><path d="M0 200 Q125 170 250 200 T500 200 T750 200 T1000 200 T1250 200 T1500 200 V220 H0Z" fill="#7c3aed"/></g>
+<text x="60" y="95" class="t" font-size="54" font-weight="800" fill="url(#tx)">Jigyasu Singh Chouhan</text>
+<text x="62" y="130" class="t" font-size="22" fill="#e2e8f0" letter-spacing="1">DevOps  ·  Platform  ·  SRE  ·  AI Infrastructure</text>
+<g clip-path="url(#type)"><text x="62" y="176" class="m" font-size="20" fill="#00f5d4">$ automate --everything --pray-never</text></g>
+<rect class="cur" x="62" y="158" width="11" height="22" fill="#00f5d4"><animate attributeName="x" values="62;496;496;62" keyTimes="0;0.35;0.9;1" dur="9s" repeatCount="indefinite"/></rect>
+</g></svg>
