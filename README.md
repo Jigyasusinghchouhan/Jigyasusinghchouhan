@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Jigyasu Singh Chouhan: DevOps, Platform, SRE and AI Infrastructure" width="100%"/>
 
 <p>
-  <a href="https://www.linkedin.com/in/jigyasusinghchouahn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/jigyasusinghchouhan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:jigyashu2001@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://jigyasusinghchouhan.github.io"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://breezestay.in"><img src="https://img.shields.io/badge/BreezeStay.in-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
@@ -315,7 +315,7 @@ Open to discussing: DevOps · Platform Engineering · SRE · AWS ·
 Kubernetes · Terraform · AI/LLM infrastructure · Startup infrastructure
 ```
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouahn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouhan/)
 [![Email](https://img.shields.io/badge/Email-Reach_Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jigyashu2001@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jigyasusinghchouhan.github.io)
 
