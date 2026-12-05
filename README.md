@@ -42,8 +42,11 @@
              (Pune · Bangalore · Remote)
 ──────────────────────────────────────────────────────────
   current  :
-    - Associate DevOps Engineer @ Rootle AI
     - Founder & Sole Engineer @ BreezeStay (independent)
+    - Open to DevOps / Platform / SRE roles
+
+  previous :
+    - Associate DevOps Engineer @ Rootle AI (Nov 2025 – Dec 2026)
 
   building :
     - BreezeStay: zero-brokerage rental marketplace
@@ -72,7 +75,7 @@
 
 I build and operate the infrastructure that keeps production systems running: CI/CD pipelines, AWS and hybrid environments, and GPU-backed AI workloads.
 
-At **Rootle AI** I work as an Associate DevOps Engineer, operating cloud and hybrid infrastructure (18+ production and 10+ staging servers), self-hosted vLLM inference, and Jenkins and GitHub Actions automation. Before that I was at **Vrinsoft** and **Sigma Solve**, where I owned DevOps for 10+ production stacks across Python, Node.js, .NET, PHP/Laravel and WordPress.
+Until December 2026 I worked at **Rootle AI** as an Associate DevOps Engineer, operating cloud and hybrid infrastructure (18+ production and 10+ staging servers), self-hosted vLLM inference, and Jenkins and GitHub Actions automation. Before that I was at **Vrinsoft** and **Sigma Solve**, where I owned DevOps for 10+ production stacks across Python, Node.js, .NET, PHP/Laravel and WordPress.
 
 Independently, I am the **Founder & Sole Engineer of BreezeStay**, a zero-brokerage rental marketplace I design, build, deploy and operate end to end. I also created **Drishti Enterprise** and **Sutra Monitor**. All three are my own work, built for no employer.
 
@@ -149,11 +152,11 @@ Independently, I am the **Founder & Sole Engineer of BreezeStay**, a zero-broker
 ## 💼 Work Experience
 
 <details open>
-<summary><b>🤖 Associate DevOps Engineer — Rootle AI &nbsp;|&nbsp; Nov 2025 – Present</b></summary>
+<summary><b>🤖 Associate DevOps Engineer — Rootle AI &nbsp;|&nbsp; Nov 2025 – Dec 2026</b></summary>
 
 <br/>
 
-> Operating cloud, hybrid and GPU infrastructure for production AI and platform workloads.
+> Operated cloud, hybrid and GPU infrastructure for production AI and platform workloads.
 
 | Area | What I built / delivered |
 |------|--------------------------|
