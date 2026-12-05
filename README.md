@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=Associate+DevOps+Engineer+%40+Rootle+AI;Building+AI+%26+LLM+Production+Infrastructure;Kubernetes+%7C+Terraform+%7C+AWS+%7C+ArgoCD;Reducing+Deployment+Time+by+50%25+%E2%80%94+Proven;SRE+%7C+Observability+%7C+DevSecOps+%7C+GitOps;Co-Founder+%40+BreezeStay+%E2%80%94+breezestay.in" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=Associate+DevOps+Engineer+%40+Rootle+AI;Building+AI+%26+LLM+Production+Infrastructure;Kubernetes+%7C+Terraform+%7C+AWS+%7C+ArgoCD;Self-Hosted+LLM+Inference+with+vLLM;SRE+%7C+Observability+%7C+DevSecOps;Founder+%26+Sole+Engineer+%40+BreezeStay+%E2%80%94+breezestay.in" alt="Typing SVG" />
 </p>
 
 <!-- Social Badges -->
@@ -33,12 +33,11 @@
 <!-- Impact Numbers Banner -->
 <table>
   <tr>
-    <td align="center"><b>⚡ 50%</b><br/><sub>Deployment Time Reduced</sub></td>
-    <td align="center"><b>🎯 99.9%</b><br/><sub>Uptime Maintained</sub></td>
-    <td align="center"><b>🚀 25%</b><br/><sub>GPU Cost Optimized</sub></td>
-    <td align="center"><b>📉 40%</b><br/><sub>MTTD Reduced</sub></td>
-    <td align="center"><b>🏗️ 10+</b><br/><sub>Production Stacks Owned</sub></td>
-    <td align="center"><b>🤖 2+</b><br/><sub>Years Experience</sub></td>
+    <td align="center"><b>🖥️ 18+ / 10+</b><br/><sub>Production / Staging Servers Managed</sub></td>
+    <td align="center"><b>🚀 15+</b><br/><sub>Production Deployments Automated</sub></td>
+    <td align="center"><b>💰 ~40%</b><br/><sub>AWS Cost Reduction (Rootle)</sub></td>
+    <td align="center"><b>⚡ ~50%</b><br/><sub>Deploy Time Cut (Django CI/CD project)</sub></td>
+    <td align="center"><b>🏗️ 30+</b><br/><sub>Client Projects Delivered (Sigma Solve)</sub></td>
   </tr>
 </table>
 
@@ -58,13 +57,13 @@
 ──────────────────────────────────────────────────────────
   current  :
     - Associate DevOps Engineer @ Rootle AI
-    - Co-Founder @ BreezeStay (breezestay.in)
+    - Founder & Sole Engineer @ BreezeStay (breezestay.in)
   
   building :
     - GPU-backed AI/LLM production infrastructure
     - Cloud-native observability platforms
     - GitOps pipelines with ArgoCD + Helm
-    - BreezeStay — broker-free rental SaaS platform
+    - BreezeStay, Drishti Enterprise, Sutra Monitor (independent)
 ──────────────────────────────────────────────────────────
   certifications:
     - AWS Certified Solutions Architect – Associate (SAA-C03)
@@ -88,11 +87,11 @@
 
 I build and operate the infrastructure that keeps production systems **fast, reliable, and cost-efficient** — from CI/CD pipelines to GPU-backed AI/LLM workloads running at scale.
 
-Currently at **Rootle AI** as Associate DevOps Engineer, running cloud infrastructure for Agentic AI systems — real-time GPU inference, Kubernetes-based deployments, and observability pipelines across AWS and Azure. Previously at **Sigma Solve** and **Vrinsoft**, where I owned DevOps operations for 10+ production stacks spanning Python/FastAPI, Node.js, .NET, PHP/Laravel, and WordPress.
+Currently at **Rootle AI** as Associate DevOps Engineer, running cloud and hybrid infrastructure (18+ production and 10+ staging servers), GPU-based vLLM inference, and CI/CD automation. Previously at **Sigma Solve** and **Vrinsoft**, where I owned DevOps operations for 10+ production stacks spanning Python/FastAPI, Node.js, .NET, PHP/Laravel, and WordPress.
 
-Also **Co-Founder of BreezeStay** — a broker-free rental platform where I lead all infrastructure, architecture, and deployment strategy end-to-end.
+Independently, I am the **Founder & Sole Engineer of BreezeStay**, a zero-brokerage rental marketplace I design, build, deploy and operate end to end, and the creator of **Drishti Enterprise** and **Sutra Monitor**, two monitoring tools built on my own, not for any employer.
 
-My edge: I combine **deep operational experience** (production incidents, SLO tracking, cost optimization) with **rare AI/LLM infrastructure expertise** — deploying and tuning GPU workloads in production, something few engineers at 2.5 years experience have done.
+I combine production operations experience with hands-on AI/LLM infrastructure: self-hosting and benchmarking models on GPUs.
 
 </details>
 
@@ -100,18 +99,11 @@ My edge: I combine **deep operational experience** (production incidents, SLO tr
 
 ## 🏆 Key Achievements
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  🚀  Reduced deployment time by 50% via CI/CD pipeline optimization │
-│  💡  Cut GPU inference cost by 25% through workload tuning          │
-│  📊  Reduced MTTD by 40% with custom Prometheus alerting stack      │
-│  🔒  Zero critical vulnerabilities — DevSecOps across 10+ repos     │
-│  ⚡  Maintained 99.9%+ uptime with multi-AZ HA architecture         │
-│  🛠️  Built internal Cloud Observability Platform from scratch        │
-│  📉  Reduced P1 incident RTO to < 1 hour across all stacks          │
-│  🤖  Deployed production LLM systems on GPU infrastructure (rare)   │
-└─────────────────────────────────────────────────────────────────┘
-```
+- Automated **15+ production deployments** with Jenkins and GitHub Actions (Rootle AI).
+- Reduced AWS infrastructure cost by **approximately 40%** through right-sizing, scheduling and governance (Rootle AI).
+- Served Qwen, Llama, Gemma and Mistral with **vLLM on GPUs** and benchmarked latency, throughput, utilisation and cost.
+- Cut deployment time by **approximately 50%** in my Django CI/CD platform on AWS (independent project).
+- Founded and independently operate **BreezeStay**, built **Drishti Enterprise** and **Sutra Monitor**.
 
 ---
 
@@ -188,17 +180,16 @@ My edge: I combine **deep operational experience** (production incidents, SLO tr
 
 <br/>
 
-> Building production infrastructure for **Agentic AI & Voice Agent systems** — where DevOps meets the frontier of AI.
+> Operating cloud, hybrid and GPU infrastructure for production AI and platform workloads.
 
 | Area | What I Built / Delivered |
 |------|--------------------------|
-| **AI/LLM Infra** | GPU-backed AWS infrastructure for real-time LLM inference — reduced latency ~30%, cost/inference by 25% |
-| **CI/CD** | Jenkins + GitHub Actions pipelines for AI/ML deployments — cut manual effort by 60% |
-| **Observability** | Custom Prometheus metrics for AI workloads + Grafana dashboards — MTTD reduced by 35% |
-| **Kubernetes** | K8s-based orchestration for containerized AI services with HPA and resource optimization |
-| **DevSecOps** | IAM least-privilege policies, secrets management, CI/CD security gates — 0 critical vulnerabilities |
-| **Reliability** | Multi-AZ HA architecture with auto-scaling — 99.9%+ uptime SLA |
-| **Platform** | Built internal Cloud Observability Platform: real-time metrics, alerting, server lifecycle automation |
+| **AI/LLM Infra** | Self-hosted vLLM inference on GPUs for Qwen, Llama, Gemma and Mistral; benchmarked latency, throughput, GPU utilisation and cost |
+| **CI/CD** | Automated 15+ production deployments with Jenkins and GitHub Actions |
+| **Cost** | Reduced AWS cost by ~40% via right-sizing, scheduling automation and governance |
+| **Distributed systems** | Redis, RabbitMQ and Celery asynchronous workflows |
+| **Operations** | 18+ production and 10+ staging servers across AWS and hybrid environments; backup and recovery support with DBAs |
+| **Security** | IAM roles, secrets management, access governance; supported ISO 27001 and SOC 2 audits |
 
 **Stack:** `AWS (EC2/ECS/EKS/S3/RDS/CloudWatch/IAM)` `Docker` `Kubernetes` `Jenkins` `GitHub Actions` `Prometheus` `Grafana` `Python` `Bash`
 
@@ -232,12 +223,12 @@ My edge: I combine **deep operational experience** (production incidents, SLO tr
 
 | Area | Delivered |
 |------|-----------|
-| **CI/CD** | 3x release frequency, 30% fewer deployment failures |
+| **CI/CD** | Jenkins, GitHub Actions and GitLab CI/CD pipelines with automated build, test, deploy and rollback |
 | **AI/ML** | FastAPI + RabbitMQ + Redis + Celery microservice deployments |
-| **Observability** | Grafana + Prometheus + New Relic — MTTD reduced 40% |
-| **DevSecOps** | SAST with SonarQube + Trivy + IAM RBAC — 10+ repo compliance |
-| **Reliability** | P1–P3 incident resolution, RTO < 1 hour |
-| **Documentation** | Runbooks + deployment docs — 50% faster engineer onboarding |
+| **Observability** | Grafana, Prometheus, CloudWatch and New Relic monitoring |
+| **DevSecOps** | IAM security, secrets management and automated security scanning |
+| **Reliability** | P1–P3 incident resolution for 10+ live applications |
+| **Documentation** | Runbooks and deployment documentation |
 
 **Stack:** `AWS (EC2/S3/RDS/ALB/IAM/VPC)` `Azure` `Docker` `Kubernetes` `Jenkins` `GitHub Actions` `GitLab CI/CD` `Grafana` `Prometheus` `New Relic` `SonarQube` `Trivy` `NGINX` `Cloudflare`
 
@@ -247,88 +238,28 @@ My edge: I combine **deep operational experience** (production incidents, SLO tr
 
 ## 🚀 Projects
 
-<div align="center">
+Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigyasusinghchouhan.github.io/projects.html)**
 
-### 🏨 BreezeStay — Broker-Free Rental Platform
-[![BreezeStay](https://img.shields.io/badge/Live-breezestay.in-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://breezestay.in)
-[![Status](https://img.shields.io/badge/Status-Production-00C853?style=for-the-badge)](https://breezestay.in)
+### Independent work
 
-</div>
+| Project | Role | What it is | Stack |
+|---------|------|------------|-------|
+| **[BreezeStay](https://breezestay.in)** | Founder & Sole Engineer | Zero-brokerage rental marketplace for PGs, hostels, shared flats, rooms and flatmate discovery | Next.js, TypeScript, Node.js, MongoDB, REST APIs, JWT/RBAC, Docker, AWS EC2, Terraform |
+| **[Drishti Enterprise](https://drishti.breezestay.in)** | Creator & Engineer | AWS observability and infrastructure management: EC2/RDS monitoring, CloudWatch, health checks, server lifecycle actions | Next.js, React, TypeScript, AWS SDK v3, Zod, Docker |
+| **[Sutra Monitor](https://sutra.breezestay.in)** | Creator & Engineer | Open-source, agent-based infrastructure monitoring with a central dashboard | Agents, dashboard |
+| **Django CI/CD Platform on AWS** | Designer & Engineer | Three-tier AWS deployment; Jenkins, SonarQube and Docker pipeline behind NGINX; ~50% shorter deployments (approximate, self-reported) | Django, Docker, Jenkins, SonarQube, NGINX, AWS EC2 |
 
-> **Co-Founder & Infrastructure Lead** — designing and operating the full cloud stack for a real-world SaaS product.
+### Professional work
 
-- **Architecture:** AWS-powered microservices with containerized workloads (Docker + Kubernetes)
-- **CI/CD:** Fully automated pipelines — code commit → production with zero manual steps
-- **IaC:** Terraform-managed infrastructure for reproducible environments
-- **Observability:** Prometheus + Grafana monitoring with automated alerting
-- **Security:** DevSecOps practices — vulnerability scanning, secrets management, IAM hardening
-- **Scale:** Designed for multi-user concurrent access with autoscaling and fault tolerance
+| Project | Role | What it is |
+|---------|------|------------|
+| **Multi-Model AI Infrastructure** (Rootle AI) | DevOps / AI Infrastructure Engineer | Self-hosted Qwen, Llama, Gemma and Mistral on GPUs with vLLM, CUDA and Docker; real-time and batch workloads; latency, throughput and cost benchmarking |
 
----
+### Academic
 
-<div align="center">
+- **[Timetable Generation System](https://github.com/Jigyasusinghchouhan/Timetable-Generation-System)**: Django app that generates timetables with a genetic algorithm; includes a Dockerfile.
 
-### 🔭 Cloud Observability & Infrastructure Management Platform
-
-</div>
-
-> Built an **internal SRE platform** at Rootle — replacing manual cloud console operations with automated infrastructure management.
-
-```
-Real-time Metrics ──► CPU · Memory · Disk · Network (all instances)
-Automated Alerting ──► Proactive incident detection (MTTD –35%)  
-Server Lifecycle  ──► Start · Stop · Reboot without console access
-Cost Dashboard    ──► GPU utilization tracking + cost per inference
-```
-
----
-
-<div align="center">
-
-### ⚡ Scalable CI/CD Automation System
-
-</div>
-
-> End-to-end pipeline automation across **multiple tech stacks** with quality gates, security scanning, and zero-downtime deploys.
-
-```
-Code Push ──► Lint & SAST (SonarQube + Trivy)
-         ──► Unit & Integration Tests
-         ──► Docker Build + Image Scan
-         ──► Deploy to Staging (auto)
-         ──► Manual Gate ──► Deploy to Production
-         ──► Rollback Trigger (on failure)
-Result: 50% faster deployments · 30% fewer failures
-```
-
----
-
-## 🤖 AI & Platform Engineering Focus
-
-```
-┌──────────────────────────────────────────────────────────────────┐
-│                    AI INFRASTRUCTURE STACK                        │
-├──────────────────────────────────────────────────────────────────┤
-│  LLM / Model Layer  │  vLLM · Hugging Face · OpenAI APIs          │
-│  Serving Layer      │  FastAPI · Docker · Kubernetes (GPU nodes)  │
-│  Infra Layer        │  AWS EC2 (GPU) · EKS · Auto Scaling          │
-│  Observability      │  Custom Prometheus metrics · Grafana          │
-│  CI/CD              │  GitHub Actions → DockerHub → K8s deploy     │
-│  Cost Control       │  Spot instances · GPU utilization tuning     │
-└──────────────────────────────────────────────────────────────────┘
-```
-
-```
-┌──────────────────────────────────────────────────────────────────┐
-│                   PLATFORM ENGINEERING STACK                      │
-├──────────────────────────────────────────────────────────────────┤
-│  GitOps             │  ArgoCD · Helm Charts · Git as source of truth│
-│  IaC                │  Terraform modules · Ansible playbooks        │
-│  Secrets            │  HashiCorp Vault · AWS Secrets Manager        │
-│  Policy             │  IAM RBAC · OPA (learning) · DevSecOps gates  │
-│  Environments       │  Dev · Staging · Prod with parity guarantees  │
-└──────────────────────────────────────────────────────────────────┘
-```
+> BreezeStay, Drishti and Sutra are independent projects and are not related to any employer. No customer, traffic or uptime figures are claimed.
 
 ---
 
