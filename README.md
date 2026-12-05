@@ -19,9 +19,9 @@
   <tr>
     <td align="center"><b>🖥️ 18+ / 10+</b><br/><sub>Production / staging servers managed</sub></td>
     <td align="center"><b>🚀 15+</b><br/><sub>Production deployments automated</sub></td>
-    <td align="center"><b>💰 ~40%</b><br/><sub>AWS cost reduction (Rootle AI)</sub></td>
+    <td align="center"><b>💰 ~40%</b><br/><sub>AWS cost reduction </sub></td>
     <td align="center"><b>⚡ ~50%</b><br/><sub>Deploy time cut (Django CI/CD project)</sub></td>
-    <td align="center"><b>🏗️ 30+</b><br/><sub>Client projects delivered (Sigma Solve)</sub></td>
+    <td align="center"><b>🏗️ 30+</b><br/><sub>Client projects delivered </sub></td>
   </tr>
 </table>
 
@@ -127,7 +127,7 @@ Independently, I am the **Founder & Sole Engineer of BreezeStay**, a zero-broker
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-`Qwen` `Llama` `Gemma` `Mistral` `Multi-model serving` `GPU benchmarking`
+`Multi-model serving` `GPU benchmarking`
 
 ### 🔐 Quality & Security
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
@@ -160,7 +160,7 @@ Independently, I am the **Founder & Sole Engineer of BreezeStay**, a zero-broker
 
 | Area | What I built / delivered |
 |------|--------------------------|
-| **AI/LLM infra** | Self-hosted vLLM inference on GPUs for Qwen, Llama, Gemma and Mistral; benchmarked latency, throughput, GPU utilisation and cost |
+| **AI/LLM infra** | Self-hosted vLLM inference on GPUs for multiple open-weight LLMs; benchmarked latency, throughput, GPU utilisation and cost |
 | **CI/CD** | Automated 15+ production deployments with Jenkins and GitHub Actions |
 | **Cost** | Reduced AWS cost by ~40% via right-sizing, scheduling automation and governance |
 | **Distributed systems** | Redis, RabbitMQ and Celery asynchronous workflows |
@@ -220,7 +220,7 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 
 ### 🌱 Independent work
 
-> BreezeStay, Drishti and Sutra are my own projects. They are not Rootle projects.
+> BreezeStay, Drishti and Sutra are my own projects. They are independent, not employer work.
 
 | Project | Role | What it is | Stack |
 |---------|------|------------|-------|
@@ -229,11 +229,11 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 | **[Sutra Monitor](https://sutra.breezestay.in)** | Creator & Engineer | Open-source, agent-based infrastructure monitoring with a central dashboard | Agents, dashboard |
 | **Django CI/CD Platform on AWS** | Designer & Engineer | Three-tier AWS deployment with a Jenkins, SonarQube and Docker pipeline behind NGINX; ~50% shorter deployments (approximate, self-reported) | Django, Docker, Jenkins, SonarQube, NGINX, AWS EC2 |
 
-### 🏢 Professional work
+### 🏢 Professional work (employer details omitted)
 
 | Project | Role | What it is |
 |---------|------|------------|
-| **Multi-Model AI Infrastructure** (Rootle AI) | DevOps / AI Infrastructure Engineer | Self-hosted Qwen, Llama, Gemma and Mistral on GPUs with vLLM, CUDA and Docker; real-time and batch workloads; latency, throughput and cost benchmarking |
+| **Multi-Model AI Infrastructure** | DevOps / AI Infrastructure Engineer | Self-hosted open-weight LLMs on GPUs with vLLM, CUDA and Docker; real-time and batch workloads; latency, throughput and cost benchmarking |
 
 ### 🎓 Academic
 
@@ -269,7 +269,7 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 
 ```
   real-time requests ─┐
-                      ├─► workload-specific routing ─► vLLM ─► Qwen · Llama · Gemma · Mistral
+                      ├─► workload-specific routing ─► vLLM ─► open-weight LLMs
   batch jobs ─────────┘                                 │
                                                         └─► CUDA · Docker · GPU hosts
   measured for: latency · throughput · GPU utilisation · inference cost
