@@ -202,8 +202,6 @@ Owned DevOps for 10+ production stacks (Python, Node.js, .NET, PHP/Laravel, Word
 | [AWS Certified Solutions Architect – Associate (SAA-C03)](https://www.credly.com/badges/4d9b1f2b-e49f-4742-b7d5-4d13f0afee01/public_url) | Amazon Web Services | ✅ Certified |
 | AWS Academy Cloud Architecting | AWS Academy | ✅ Graduate |
 | AWS Cloud Technical Essentials | edX / AWS | ✅ Completed |
-| AWS DevOps Engineer Professional (DOP-C02) | Amazon Web Services | 🔄 In progress |
-| Certified Kubernetes Administrator (CKA) | CNCF | 🔄 In progress |
 
 **Education:** MCA, MIT World Peace University, Pune (2022–2024) · BCA, SP College, Mohanlal Sukhadia University, Udaipur (2019–2022)
 
