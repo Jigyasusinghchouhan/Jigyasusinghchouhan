@@ -9,7 +9,7 @@
   <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-7a1f4d?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p><b>DevOps Engineer · AWS Certified Solutions Architect – Associate · Pune · open to Ahmedabad, Bangalore &amp; remote</b><br/><sub>Portfolio, case studies and resume: <a href="https://jigyasusinghchouhan.github.io">jigyasusinghchouhan.github.io</a></sub></p>
+<p><b>DevOps / Platform / SRE Engineer · AWS Certified Solutions Architect – Associate (SAA-C03, Dec 2026) · Pune, India · open to Ahmedabad, Bangalore &amp; remote</b><br/><sub>Portfolio, case studies and resume: <a href="https://jigyasusinghchouhan.github.io">jigyasusinghchouhan.github.io</a></sub></p>
 
 <table>
   <tr>
@@ -44,7 +44,7 @@
 <tr>
 <td width="62%">
 
-### [BreezeStay](https://breezestay.in) · Founder & Sole Engineer
+### [BreezeStay](https://breezestay.in) · Founder & Sole Engineer · May 2023 – Present
 
 Zero-brokerage, **owner-authorised** rentals — flats, rooms, PGs and flatmate matching, with the fee clear before booking. No broker commission, no fake listings.
 
@@ -193,7 +193,7 @@ Jenkins / GitHub Actions / GitLab CI pipelines with standardised build-test-depl
 
 | Credential | Issuer | Status |
 |---|---|---|
-| [AWS Certified Solutions Architect – Associate (SAA-C03)](https://www.credly.com/badges/4d9b1f2b-e49f-4742-b7d5-4d13f0afee01/public_url) | Amazon Web Services | ✅ Certified |
+| [AWS Certified Solutions Architect – Associate (SAA-C03)](https://www.credly.com/badges/4d9b1f2b-e49f-4742-b7d5-4d13f0afee01/public_url) | Amazon Web Services | ✅ Certified, Dec 2026 |
 | AWS Academy Cloud Architecting | AWS Academy | ✅ Graduate |
 | AWS Cloud Technical Essentials | edX / AWS | ✅ Completed |
 
@@ -222,7 +222,7 @@ Jenkins / GitHub Actions / GitLab CI pipelines with standardised build-test-depl
 - 🐳 [**End-to-End DevSecOps on AWS EKS**](https://github.com/Jigyasusinghchouhan/End-to-End-DevSecOps-Kubernetes-Project-using-AWS-EKS-with-Terraform-Jenkins-and-ArgoCD) — Terraform, Jenkins and ArgoCD pipeline with security checks.
 - 🏆 GitHub achievements so far: **Pull Shark ×2**, **Pair Extraordinaire**, **Quickdraw** and **YOLO** — earned through merged pull requests and collaboration.
 
-I ship small, real improvements regularly: docs, accessibility, SEO and reliability fixes across my own projects.
+1,113 contributions in the last year and counting. I ship small, real improvements regularly: docs, accessibility, SEO and reliability fixes across my own projects.
 
 ## 📬 Let's connect
 
