@@ -3,10 +3,10 @@
 <img src="assets/banner.svg" alt="Jigyasu Singh Chouhan — DevOps, Platform and SRE Engineer, Founder of BreezeStay" width="100%"/>
 
 <p>
-  <a href="https://breezestay.in"><img alt="BreezeStay" src="https://img.shields.io/badge/🏡_BreezeStay.in-fbbf24?style=for-the-badge&logoColor=04202e"/></a>
-  <a href="https://jigyasusinghchouhan.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=04202e"/></a>
-  <a href="https://www.linkedin.com/in/jigyasusinghchouhan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-2dd4bf?style=for-the-badge&logo=gmail&logoColor=04202e"/></a>
+  <a href="https://breezestay.in"><img alt="BreezeStay" src="https://img.shields.io/badge/🏡_BreezeStay.in-ffe45c?style=for-the-badge&logoColor=1b2a21"/></a>
+  <a href="https://jigyasusinghchouhan.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2fbf71?style=for-the-badge&logo=googlechrome&logoColor=1b2a21"/></a>
+  <a href="https://www.linkedin.com/in/jigyasusinghchouhan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1a7a46?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-b6f0c8?style=for-the-badge&logo=gmail&logoColor=1b2a21"/></a>
 </p>
 
 <img src="assets/terminal.svg" alt="Animated terminal: whoami, motto, Friday deploy joke, open-to-work status" width="88%"/>
@@ -228,10 +228,10 @@ Owned DevOps for 10+ production stacks (Python, Node.js, .NET, PHP/Laravel, Word
 
 Currently DevOps Engineer @ **Sigma Solve** + building **BreezeStay** — open to DevOps · Platform · SRE conversations: **AWS · Kubernetes · Terraform · AI/LLM infrastructure · startup infrastructure**
 
-[![BreezeStay](https://img.shields.io/badge/🏡_BreezeStay-breezestay.in-fbbf24?style=for-the-badge&logoColor=04202e)](https://breezestay.in)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=04202e)](https://jigyasusinghchouhan.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouhan/)
-[![Email](https://img.shields.io/badge/Email-jigyashu2001@gmail.com-2dd4bf?style=for-the-badge&logo=gmail&logoColor=04202e)](mailto:jigyashu2001@gmail.com)
+[![BreezeStay](https://img.shields.io/badge/🏡_BreezeStay-breezestay.in-ffe45c?style=for-the-badge&logoColor=1b2a21)](https://breezestay.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2fbf71?style=for-the-badge&logo=googlechrome&logoColor=1b2a21)](https://jigyasusinghchouhan.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1a7a46?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouhan/)
+[![Email](https://img.shields.io/badge/Email-jigyashu2001@gmail.com-b6f0c8?style=for-the-badge&logo=gmail&logoColor=1b2a21)](mailto:jigyashu2001@gmail.com)
 
 <sub>Built with YAML, caffeine and a healthy fear of Friday deploys. 🌊</sub>
 

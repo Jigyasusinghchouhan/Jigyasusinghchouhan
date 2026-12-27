@@ -1,57 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Jigyasu Singh Chouhan — DevOps, Platform and SRE Engineer, Founder of BreezeStay">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f0f9ff"/><stop offset=".55" stop-color="#ecfdf5"/><stop offset="1" stop-color="#fffbeb"/>
+      <stop offset="0" stop-color="#f5fbec"/><stop offset=".55" stop-color="#eaf6dd"/><stop offset="1" stop-color="#fff8d6"/>
       <animate attributeName="x2" values="1;1.4;1" dur="9s" repeatCount="indefinite"/>
       <animate attributeName="y2" values="1;.6;1" dur="9s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#155e75"/><stop offset=".45" stop-color="#0891b2"/><stop offset=".75" stop-color="#0d9488"/><stop offset="1" stop-color="#d97706"/>
+      <stop offset="0" stop-color="#14693f"/><stop offset=".45" stop-color="#1a7a46"/><stop offset=".75" stop-color="#2f8f2a"/><stop offset="1" stop-color="#8a6d00"/>
       <animate attributeName="x1" values="-0.6;0.2;-0.6" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0.4;1.6;0.4" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
-    <radialGradient id="orb1"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".65"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-    <radialGradient id="orb2"><stop offset="0" stop-color="#fde68a" stop-opacity=".8"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
-    <radialGradient id="orb3"><stop offset="0" stop-color="#99f6e4" stop-opacity=".8"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb1"><stop offset="0" stop-color="#ff9ec4" stop-opacity=".65"/><stop offset="1" stop-color="#2fbf71" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#ffe45c" stop-opacity=".8"/><stop offset="1" stop-color="#ffe45c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb3"><stop offset="0" stop-color="#b6f0c8" stop-opacity=".8"/><stop offset="1" stop-color="#8fd14f" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="1200" height="380" rx="28" fill="url(#bg)" stroke="#bae6fd" stroke-width="2"/>
+  <rect width="1200" height="380" rx="28" fill="url(#bg)" stroke="#9fd9a8" stroke-width="2"/>
   <circle cx="1020" cy="40" r="260" fill="url(#orb1)"><animate attributeName="cx" values="1020;940;1020" dur="11s" repeatCount="indefinite"/><animate attributeName="cy" values="40;110;40" dur="11s" repeatCount="indefinite"/></circle>
   <circle cx="120" cy="360" r="240" fill="url(#orb3)"><animate attributeName="cx" values="120;210;120" dur="13s" repeatCount="indefinite"/></circle>
   <circle cx="760" cy="380" r="190" fill="url(#orb2)"><animate attributeName="cy" values="380;300;380" dur="10s" repeatCount="indefinite"/></circle>
   <!-- breeze waves -->
   <g fill="none" stroke-linecap="round">
-    <path d="M-40 300 C 200 240, 380 340, 640 285 S 1040 230, 1260 300" stroke="#0891b2" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 14">
+    <path d="M-40 300 C 200 240, 380 340, 640 285 S 1040 230, 1260 300" stroke="#1a7a46" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 14">
       <animate attributeName="stroke-dashoffset" values="0;-240" dur="7s" repeatCount="indefinite"/></path>
-    <path d="M-40 335 C 220 285, 420 370, 700 320 S 1060 275, 1260 335" stroke="#0d9488" stroke-opacity=".4" stroke-width="3" stroke-dasharray="6 16">
+    <path d="M-40 335 C 220 285, 420 370, 700 320 S 1060 275, 1260 335" stroke="#2f8f2a" stroke-opacity=".4" stroke-width="3" stroke-dasharray="6 16">
       <animate attributeName="stroke-dashoffset" values="0;220" dur="9s" repeatCount="indefinite"/></path>
-    <path d="M-40 70 C 260 20, 520 110, 820 60 S 1120 25, 1260 70" stroke="#f59e0b" stroke-opacity=".5" stroke-width="2.5" stroke-dasharray="4 14">
+    <path d="M-40 70 C 260 20, 520 110, 820 60 S 1120 25, 1260 70" stroke="#e0b800" stroke-opacity=".5" stroke-width="2.5" stroke-dasharray="4 14">
       <animate attributeName="stroke-dashoffset" values="0;-180" dur="8s" repeatCount="indefinite"/></path>
   </g>
   <!-- node network -->
-  <g stroke="#0891b2" stroke-opacity=".45" stroke-width="1.5">
+  <g stroke="#1a7a46" stroke-opacity=".45" stroke-width="1.5">
     <path d="M920 110 L1010 70 L1090 140 L1000 200 L920 110 M1010 70 L1000 200 M1090 140 L1000 200" fill="none" stroke-dasharray="5 7">
       <animate attributeName="stroke-dashoffset" values="0;-120" dur="6s" repeatCount="indefinite"/></path>
   </g>
-  <g fill="#0891b2">
+  <g fill="#1a7a46">
     <circle cx="920" cy="110" r="6"><animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="1010" cy="70" r="5" fill="#f59e0b"><animate attributeName="r" values="5;8;5" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="70" r="5" fill="#e0b800"><animate attributeName="r" values="5;8;5" dur="3.6s" repeatCount="indefinite"/></circle>
     <circle cx="1090" cy="140" r="7"><animate attributeName="r" values="7;4;7" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="1000" cy="200" r="5" fill="#0d9488"><animate attributeName="r" values="5;9;5" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1000" cy="200" r="5" fill="#2f8f2a"><animate attributeName="r" values="5;9;5" dur="4s" repeatCount="indefinite"/></circle>
     <circle cx="180" cy="80" r="4" opacity=".8"><animate attributeName="cy" values="80;60;80" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="260" cy="55" r="3" fill="#f59e0b" opacity=".8"><animate attributeName="cy" values="55;78;55" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="55" r="3" fill="#e0b800" opacity=".8"><animate attributeName="cy" values="55;78;55" dur="6s" repeatCount="indefinite"/></circle>
     <circle cx="860" cy="290" r="4" opacity=".7"><animate attributeName="cy" values="290;268;290" dur="5.5s" repeatCount="indefinite"/></circle>
   </g>
+  <!-- film perforations -->
+  <g fill="none" stroke="#1b2a21" stroke-opacity=".5" stroke-width="8" stroke-dasharray="14 14">
+    <line x1="14" y1="10" x2="1186" y2="10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
+    <line x1="14" y1="370" x2="1186" y2="370"><animate attributeName="stroke-dashoffset" values="0;56" dur="3s" repeatCount="indefinite"/></line>
+  </g>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#17663f" letter-spacing="3">
+    <text x="1180" y="352" text-anchor="end">SCENE 01 · TAKE 1 · A DEVOPS FEATURE PRESENTATION</text>
+  </g>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="70" y="58" width="520" height="34" rx="17" fill="#ffffff" fill-opacity=".82" stroke="#0891b2" stroke-opacity=".55"/>
-    <circle cx="94" cy="75" r="6" fill="#0d9488"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
-    <text x="112" y="81" font-size="16" letter-spacing="2.5" fill="#0e7490">DEVOPS @ SIGMA SOLVE · FOUNDER @ BREEZESTAY</text>
+    <rect x="70" y="58" width="520" height="34" rx="17" fill="#ffffff" fill-opacity=".82" stroke="#1a7a46" stroke-opacity=".55"/>
+    <circle cx="94" cy="75" r="6" fill="#2f8f2a"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="112" y="81" font-size="16" letter-spacing="2.5" fill="#17663f">DEVOPS @ SIGMA SOLVE · FOUNDER @ BREEZESTAY</text>
     <text x="68" y="168" font-size="64" font-weight="800" fill="url(#name)">Jigyasu Singh Chouhan</text>
-    <text x="70" y="212" font-size="27" font-weight="600" fill="#1e3a4c">DevOps · Platform · SRE Engineer — Pune, India</text>
-    <text x="70" y="252" font-size="21" fill="#47657a">Founder &amp; Sole Engineer @ <tspan fill="#b45309" font-weight="700">BreezeStay</tspan> · AWS · Kubernetes · Terraform · AI infrastructure</text>
+    <text x="70" y="212" font-size="27" font-weight="600" fill="#1b2a21">DevOps · Platform · SRE Engineer — Pune, India</text>
+    <text x="70" y="252" font-size="21" fill="#3f5a47">Founder &amp; Sole Engineer @ <tspan fill="#5f5400" font-weight="700">BreezeStay</tspan> · AWS · Kubernetes · Terraform · AI infrastructure</text>
     <g font-size="16" font-weight="700">
-      <rect x="70" y="282" width="196" height="40" rx="20" fill="#0891b2"/><text x="168" y="308" text-anchor="middle" fill="#ffffff">AWS SAA-C03 ✓</text>
-      <rect x="282" y="282" width="252" height="40" rx="20" fill="#ffffff" stroke="#0d9488" stroke-width="1.6" fill-opacity=".7"/><text x="408" y="308" text-anchor="middle" fill="#0f766e">18+ prod servers operated</text>
-      <rect x="550" y="282" width="218" height="40" rx="20" fill="#ffffff" stroke="#d97706" stroke-width="1.6" fill-opacity=".7"/><text x="659" y="308" text-anchor="middle" fill="#b45309">~40% AWS cost cut</text>
+      <rect x="70" y="282" width="196" height="40" rx="20" fill="#1a7a46"/><text x="168" y="308" text-anchor="middle" fill="#ffffff">AWS SAA-C03 ✓</text>
+      <rect x="282" y="282" width="252" height="40" rx="20" fill="#ffffff" stroke="#2f8f2a" stroke-width="1.6" fill-opacity=".7"/><text x="408" y="308" text-anchor="middle" fill="#17663f">18+ prod servers operated</text>
+      <rect x="550" y="282" width="218" height="40" rx="20" fill="#ffffff" stroke="#8a6d00" stroke-width="1.6" fill-opacity=".7"/><text x="659" y="308" text-anchor="middle" fill="#5f5400">~40% AWS cost cut</text>
     </g>
   </g>
 </svg>
