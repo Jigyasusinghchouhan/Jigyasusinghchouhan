@@ -9,6 +9,8 @@
   <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-b6f0c8?style=for-the-badge&logo=gmail&logoColor=1b2a21"/></a>
 </p>
 
+<p><b>DevOps Engineer · AWS Certified Solutions Architect – Associate · Pune · open to Ahmedabad, Bangalore &amp; remote</b><br/><sub>Portfolio, case studies and resume: <a href="https://jigyasusinghchouhan.github.io">jigyasusinghchouhan.github.io</a></sub></p>
+
 <img src="assets/terminal.svg" alt="Animated terminal: whoami, motto, Friday deploy joke, open-to-work status" width="88%"/>
 
 <sub>Loading personality.exe … 100% (the other 0% is coffee ☕)</sub>
@@ -67,7 +69,7 @@ location  : Pune, India
 current   : DevOps Engineer @ Sigma Solve (Dec 2026 – Present, rejoined)
             Founder & Sole Engineer @ BreezeStay (independent)
 previous  : Associate DevOps Engineer @ Rootle AI (Nov 2025 – Dec 2026)
-open_to   : DevOps · Platform · SRE conversations (Pune · Bangalore · Remote)
+open_to   : DevOps · Platform · SRE conversations (Pune · Ahmedabad · Bangalore · Remote)
 philosophy:
   - Automate everything that introduces human error
   - Design for failure — reliability is non-negotiable
