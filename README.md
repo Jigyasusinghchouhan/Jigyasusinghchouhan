@@ -3,10 +3,10 @@
 <img src="assets/banner.svg" alt="Jigyasu Singh Chouhan — DevOps, Platform and SRE Engineer, Founder of BreezeStay" width="100%"/>
 
 <p>
-  <a href="https://breezestay.in"><img alt="BreezeStay" src="https://img.shields.io/badge/🏡_BreezeStay.in-ffe45c?style=for-the-badge&logoColor=1b2a21"/></a>
-  <a href="https://jigyasusinghchouhan.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2fbf71?style=for-the-badge&logo=googlechrome&logoColor=1b2a21"/></a>
-  <a href="https://www.linkedin.com/in/jigyasusinghchouhan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1a7a46?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-b6f0c8?style=for-the-badge&logo=gmail&logoColor=1b2a21"/></a>
+  <a href="https://breezestay.in"><img alt="BreezeStay" src="https://img.shields.io/badge/🏡_BreezeStay.in-6b6000?style=for-the-badge&logoColor=white"/></a>
+  <a href="https://jigyasusinghchouhan.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-17663f?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/jigyasusinghchouhan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1b5e3a?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-14532d?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <p><b>DevOps Engineer · AWS Certified Solutions Architect – Associate · Pune · open to Ahmedabad, Bangalore &amp; remote</b><br/><sub>Portfolio, case studies and resume: <a href="https://jigyasusinghchouhan.github.io">jigyasusinghchouhan.github.io</a></sub></p>
@@ -60,7 +60,7 @@ Zero-brokerage, **owner-authorised** rentals — flats, rooms, PGs and flatmate 
 </tr>
 </table>
 
-## 🧠 About me
+## 🎬 About me
 
 ```yaml
 name      : Jigyasu Singh Chouhan
@@ -98,46 +98,17 @@ Independently, I am the **Founder & Sole Engineer of BreezeStay**, and I created
 
 ## 🛠️ Tech stack
 
-<div align="center">
+| | |
+|---|---|
+| ☁️ **Cloud** | ![AWS](https://img.shields.io/badge/AWS-1a7a46?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-1a7a46?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare-1a7a46?style=flat-square)<br/><sub>EC2 · ECS · EKS · S3 · RDS · ALB · VPC · IAM · Route53 · CloudWatch · CloudFront · DynamoDB</sub> |
+| 🔄 **CI/CD & IaC** | ![Jenkins](https://img.shields.io/badge/Jenkins-1a7a46?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a7a46?style=flat-square) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-1a7a46?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-1a7a46?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-1a7a46?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-1a7a46?style=flat-square) |
+| 🐳 **Containers** | ![Docker](https://img.shields.io/badge/Docker-1a7a46?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1a7a46?style=flat-square) ![ECS](https://img.shields.io/badge/ECS-1a7a46?style=flat-square) ![NGINX](https://img.shields.io/badge/NGINX-1a7a46?style=flat-square) |
+| 📊 **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-1a7a46?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-1a7a46?style=flat-square) ![CloudWatch](https://img.shields.io/badge/CloudWatch-1a7a46?style=flat-square) ![New Relic](https://img.shields.io/badge/New_Relic-1a7a46?style=flat-square) |
+| 🤖 **AI infrastructure** | ![vLLM](https://img.shields.io/badge/vLLM-9b2f64?style=flat-square) ![CUDA](https://img.shields.io/badge/CUDA-9b2f64?style=flat-square) ![GPU benchmarking](https://img.shields.io/badge/GPU_benchmarking-9b2f64?style=flat-square) ![Multi-model serving](https://img.shields.io/badge/Multi--model_serving-9b2f64?style=flat-square)<br/><sub>Redis · RabbitMQ · Celery</sub> |
+| 🔐 **Security** | ![IAM](https://img.shields.io/badge/IAM-6b6000?style=flat-square) ![Secrets management](https://img.shields.io/badge/Secrets_management-6b6000?style=flat-square) ![Branch protection](https://img.shields.io/badge/Branch_protection-6b6000?style=flat-square) ![ISO 27001 / SOC 2 support](https://img.shields.io/badge/ISO_27001_/_SOC_2_support-6b6000?style=flat-square) |
+| 💻 **Languages & data** | ![Python](https://img.shields.io/badge/Python-1a7a46?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-1a7a46?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-1a7a46?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1a7a46?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a7a46?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1a7a46?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-1a7a46?style=flat-square) |
 
-**☁️ Cloud**<br/>
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)<br/>
-`EC2` `ECS` `EKS` `S3` `RDS` `ALB` `VPC` `IAM` `Route53` `CloudWatch` `CloudFront` `DynamoDB` `Azure DevOps`
-
-**🔄 CI/CD · 🐳 Containers & IaC**<br/>
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-**📊 Observability · 🤖 AI infrastructure**<br/>
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![New Relic](https://img.shields.io/badge/New_Relic-008C99?style=for-the-badge&logo=newrelic&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)<br/>
-`Multi-model serving` `GPU benchmarking` `Redis` `RabbitMQ` `Celery`
-
-**🔐 Quality & security · 💻 Languages & data**<br/>
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)<br/>
-`IAM roles & policies` `Secrets management` `Branch protection` `ISO 27001 / SOC 2 support`
-
-</div>
-
-## 🚀 Projects
+## 🎞️ Projects (filmography)
 
 Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigyasusinghchouhan.github.io/projects.html)**
 
@@ -152,7 +123,7 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 
 > No customer, traffic or uptime figures are claimed for any project.
 
-## 💼 Experience
+## 📜 Experience (credits)
 
 <details open>
 <summary><b>🟢 DevOps Engineer — Sigma Solve, Inc. &nbsp;|&nbsp; Dec 2026 – Present</b></summary>
@@ -228,10 +199,10 @@ Owned DevOps for 10+ production stacks (Python, Node.js, .NET, PHP/Laravel, Word
 
 Currently DevOps Engineer @ **Sigma Solve** + building **BreezeStay** — open to DevOps · Platform · SRE conversations: **AWS · Kubernetes · Terraform · AI/LLM infrastructure · startup infrastructure**
 
-[![BreezeStay](https://img.shields.io/badge/🏡_BreezeStay-breezestay.in-ffe45c?style=for-the-badge&logoColor=1b2a21)](https://breezestay.in)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2fbf71?style=for-the-badge&logo=googlechrome&logoColor=1b2a21)](https://jigyasusinghchouhan.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1a7a46?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouhan/)
-[![Email](https://img.shields.io/badge/Email-jigyashu2001@gmail.com-b6f0c8?style=for-the-badge&logo=gmail&logoColor=1b2a21)](mailto:jigyashu2001@gmail.com)
+[![BreezeStay](https://img.shields.io/badge/🏡_BreezeStay-breezestay.in-6b6000?style=for-the-badge&logoColor=white)](https://breezestay.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-17663f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jigyasusinghchouhan.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1b5e3a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouhan/)
+[![Email](https://img.shields.io/badge/Email-jigyashu2001@gmail.com-14532d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jigyashu2001@gmail.com)
 
 <sub>Built with YAML, caffeine and a healthy fear of Friday deploys. 🌊</sub>
 
