@@ -142,8 +142,8 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 
 | Area | Scope |
 |---|---|
-| **Role** | DevOps engineering across cloud infrastructure, CI/CD and production operations |
-| **Day to day** | Pipelines and release workflows · AWS infrastructure · monitoring · production support |
+| **Role** | DevOps Engineer |
+| **Present work** | **CI/CD** pipelines and **AWS** infrastructure |
 | **Track record** | Builds on the delivery record of my first stint (see below) |
 
 </details>
