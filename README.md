@@ -108,12 +108,13 @@ Independently, I am the **Founder & Sole Engineer of BreezeStay**, and I created
 | | |
 |---|---|
 | ☁️ **Cloud** | ![AWS](https://img.shields.io/badge/AWS-c2410c?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-c2410c?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare-c2410c?style=flat-square)<br/><sub>EC2 · ECS · EKS · S3 · RDS · ALB · VPC · IAM · Route53 · CloudWatch · CloudFront · DynamoDB</sub> |
-| 🔄 **CI/CD & IaC** | ![Jenkins](https://img.shields.io/badge/Jenkins-c2410c?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-c2410c?style=flat-square) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-c2410c?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-c2410c?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-c2410c?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-c2410c?style=flat-square) |
+| 🔄 **CI/CD & IaC** | ![Jenkins](https://img.shields.io/badge/Jenkins-c2410c?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-c2410c?style=flat-square) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-c2410c?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-c2410c?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-c2410c?style=flat-square) ![Git](https://img.shields.io/badge/Git-c2410c?style=flat-square) ![Bitbucket](https://img.shields.io/badge/Bitbucket-c2410c?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-c2410c?style=flat-square) |
 | 🐳 **Containers** | ![Docker](https://img.shields.io/badge/Docker-c2410c?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-c2410c?style=flat-square) ![ECS](https://img.shields.io/badge/ECS-c2410c?style=flat-square) ![NGINX](https://img.shields.io/badge/NGINX-c2410c?style=flat-square) |
 | 📊 **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-c2410c?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-c2410c?style=flat-square) ![CloudWatch](https://img.shields.io/badge/CloudWatch-c2410c?style=flat-square) ![New Relic](https://img.shields.io/badge/New_Relic-c2410c?style=flat-square) |
 | 🤖 **AI infrastructure** | ![vLLM](https://img.shields.io/badge/vLLM-b01e64?style=flat-square) ![CUDA](https://img.shields.io/badge/CUDA-b01e64?style=flat-square) ![GPU benchmarking](https://img.shields.io/badge/GPU_benchmarking-b01e64?style=flat-square) ![Multi-model serving](https://img.shields.io/badge/Multi--model_serving-b01e64?style=flat-square)<br/><sub>Redis · RabbitMQ · Celery</sub> |
-| 🔐 **Security** | ![IAM](https://img.shields.io/badge/IAM-7a4a00?style=flat-square) ![Secrets management](https://img.shields.io/badge/Secrets_management-7a4a00?style=flat-square) ![Branch protection](https://img.shields.io/badge/Branch_protection-7a4a00?style=flat-square) ![ISO 27001 / SOC 2 support](https://img.shields.io/badge/ISO_27001_/_SOC_2_support-7a4a00?style=flat-square) |
-| 💻 **Languages & data** | ![Python](https://img.shields.io/badge/Python-c2410c?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-c2410c?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-c2410c?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-c2410c?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-c2410c?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-c2410c?style=flat-square) |
+| 🔐 **Security** | ![IAM](https://img.shields.io/badge/IAM-7a4a00?style=flat-square) ![Secrets management](https://img.shields.io/badge/Secrets_management-7a4a00?style=flat-square) ![Branch protection](https://img.shields.io/badge/Branch_protection-7a4a00?style=flat-square) ![DevSecOps](https://img.shields.io/badge/DevSecOps-7a4a00?style=flat-square) ![ISO 27001 / ISMS / SOC 2](https://img.shields.io/badge/ISO_27001_/_ISMS_/_SOC_2-7a4a00?style=flat-square) ![Disaster recovery](https://img.shields.io/badge/Disaster_recovery-7a4a00?style=flat-square) |
+| 🌐 **Web, Linux & networking** | ![Linux](https://img.shields.io/badge/Linux-c2410c?style=flat-square) ![NGINX](https://img.shields.io/badge/NGINX-c2410c?style=flat-square) ![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-c2410c?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare-c2410c?style=flat-square) ![SSL/TLS](https://img.shields.io/badge/SSL/TLS-c2410c?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-c2410c?style=flat-square) ![VPN](https://img.shields.io/badge/VPN-c2410c?style=flat-square) |
+| 💻 **Languages & data** | ![Python](https://img.shields.io/badge/Python-c2410c?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-c2410c?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-c2410c?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-c2410c?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-c2410c?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-c2410c?style=flat-square) ![YAML](https://img.shields.io/badge/YAML-c2410c?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-c2410c?style=flat-square) |
 
 ## 🎞️ Projects (filmography)
 
@@ -137,7 +138,13 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 
 <br/>
 
-**Rejoined Sigma Solve** in December 2026 — back where my DevOps career started in Nov 2023. DevOps engineering across cloud infrastructure, CI/CD and production operations.
+**Rejoined Sigma Solve** in December 2026 — back where my DevOps career started in Nov 2023.
+
+| Area | Scope |
+|---|---|
+| **Role** | DevOps engineering across cloud infrastructure, CI/CD and production operations |
+| **Day to day** | Pipelines and release workflows · AWS infrastructure · monitoring · production support |
+| **Track record** | Builds on the delivery record of my first stint (see below) |
 
 </details>
 
@@ -171,7 +178,14 @@ Jenkins / GitHub Actions / GitLab CI pipelines with standardised build-test-depl
 
 <br/>
 
-Owned DevOps for 10+ production stacks (Python, Node.js, .NET, PHP/Laravel, WordPress) across 30+ client projects · Grafana / Prometheus / CloudWatch / New Relic · P1–P3 incident resolution · SQL Server deployments & backups.
+| Area | Delivered |
+|---|---|
+| **Delivery** | 30+ client projects · 10+ production deployments · supported 10+ live applications |
+| **CI/CD** | Release workflows for Python, Node.js, PHP/Laravel, .NET, AI/ML and JavaScript apps |
+| **Services** | Deployed FastAPI and distributed services; WordPress stacks |
+| **Observability** | Grafana, Prometheus, CloudWatch, New Relic |
+| **Security & data** | DevSecOps controls · SQL Server deployments, backups and production databases |
+| **Operations** | P1–P3 incident resolution |
 
 </details>
 
