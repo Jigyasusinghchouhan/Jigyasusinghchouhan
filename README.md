@@ -13,7 +13,7 @@
 
 <table>
   <tr>
-    <td align="center" width="50%"><b>🟢 Working now</b><br/>DevOps Engineer at <b>Sigma Solve</b><br/><sub>Dec 2026 – Present</sub></td>
+    <td align="center" width="50%"><b>🟢 Working now</b><br/>DevOps Engineer<br/><sub>Dec 2026 – Present</sub></td>
     <td align="center" width="50%"><b>🏡 Building</b><br/>Founder &amp; Sole Engineer of <b>BreezeStay</b><br/><sub>independent, own product</sub></td>
   </tr>
 </table>
@@ -50,7 +50,7 @@ Zero-brokerage, **owner-authorised** rentals — flats, rooms, PGs and flatmate 
 
 > **Honest status:** our first owner-authorised pilot home in **Pune** is being prepared. **No homes are open for booking yet** — and the site says exactly that.
 
-`Next.js` `TypeScript` `Node.js` `MongoDB` `JWT/RBAC` `Docker` `AWS` `Terraform` `CI/CD`
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `JWT/RBAC` `Docker` `AWS` `Terraform` `CI/CD`
 
 </td>
 <td width="38%" align="center">
@@ -73,9 +73,9 @@ Zero-brokerage, **owner-authorised** rentals — flats, rooms, PGs and flatmate 
 name      : Jigyasu Singh Chouhan
 title     : DevOps Engineer | Platform Engineer | SRE
 location  : Pune, India
-current   : DevOps Engineer @ Sigma Solve (Dec 2026 – Present)
+current   : DevOps Engineer (Dec 2026 – Present)
             Founder & Sole Engineer @ BreezeStay (independent)
-previous  : Associate DevOps Engineer @ Rootle AI (Nov 2025 – Dec 2026)
+previous  : Associate DevOps Engineer (Nov 2025 – Dec 2026)
 open_to   : DevOps · Platform · SRE conversations (Pune · Ahmedabad · Bangalore · Remote)
 philosophy:
   - Automate everything that introduces human error
@@ -91,7 +91,7 @@ philosophy:
 
 I build and operate the infrastructure that keeps production systems running: CI/CD pipelines, AWS and hybrid environments, and GPU-backed AI workloads.
 
-I am a DevOps Engineer at **Sigma Solve** (CI/CD and AWS), working there since December 2026. Before that, until December 2026, I worked at **Rootle AI** as an Associate DevOps Engineer — cloud and hybrid infrastructure (18+ production and 10+ staging servers), self-hosted vLLM inference, and Jenkins / GitHub Actions automation. Before that, at **Vrinsoft** and **Sigma Solve**, I owned DevOps for 10+ production stacks across Python, Node.js, .NET, PHP/Laravel and WordPress.
+I am a DevOps Engineer (current role) (CI/CD and AWS), working there since December 2026. Before that, until December 2026, I worked as an Associate DevOps Engineer — cloud and hybrid infrastructure (18+ production and 10+ staging servers), self-hosted vLLM inference, and Jenkins / GitHub Actions automation. Before that, I owned DevOps for 10+ production stacks across Python, Node.js, .NET, PHP/Laravel and WordPress.
 
 Independently, I am the **Founder & Sole Engineer of BreezeStay**, and I created **Drishti Enterprise** and **Sutra Monitor**. All three are my own work, built for no employer.
 
@@ -134,11 +134,11 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 ## 📜 Experience (credits)
 
 <details open>
-<summary><b>🟢 DevOps Engineer — Sigma Solve, Inc. &nbsp;|&nbsp; Dec 2026 – Present</b></summary>
+<summary><b>🟢 DevOps Engineer &nbsp;|&nbsp; Dec 2026 – Present</b></summary>
 
 <br/>
 
-DevOps Engineer at **Sigma Solve** since December 2026.
+DevOps Engineer (current role) since December 2026.
 
 | Area | Scope |
 |---|---|
@@ -149,7 +149,7 @@ DevOps Engineer at **Sigma Solve** since December 2026.
 </details>
 
 <details open>
-<summary><b>🤖 Associate DevOps Engineer — Rootle AI &nbsp;|&nbsp; Nov 2025 – Dec 2026</b></summary>
+<summary><b>🤖 Associate DevOps Engineer — AI infrastructure &nbsp;|&nbsp; Nov 2025 – Dec 2026</b></summary>
 
 <br/>
 
@@ -165,7 +165,7 @@ DevOps Engineer at **Sigma Solve** since December 2026.
 </details>
 
 <details>
-<summary><b>⚙️ DevOps Engineer — Vrinsoft Technology &nbsp;|&nbsp; Jul – Oct 2025</b></summary>
+<summary><b>⚙️ DevOps Engineer &nbsp;|&nbsp; Jul – Oct 2025</b></summary>
 
 <br/>
 
@@ -174,7 +174,7 @@ Jenkins / GitHub Actions / GitLab CI pipelines with standardised build-test-depl
 </details>
 
 <details>
-<summary><b>🔧 DevOps Engineer — Sigma Solve, Inc. (first stint) &nbsp;|&nbsp; Nov 2023 – Jun 2025</b></summary>
+<summary><b>🔧 DevOps Engineer &nbsp;|&nbsp; Nov 2023 – Jun 2025</b></summary>
 
 <br/>
 
@@ -216,9 +216,17 @@ Jenkins / GitHub Actions / GitLab CI pipelines with standardised build-test-depl
 
 <div align="center">
 
+## 🌱 Open source & community
+
+- 📡 [**Sutra Monitor**](https://github.com/Jigyasusinghchouhan/sutra-monitor) — open-source, agent-based infrastructure monitoring. Issues and pull requests welcome.
+- 🐳 [**End-to-End DevSecOps on AWS EKS**](https://github.com/Jigyasusinghchouhan/End-to-End-DevSecOps-Kubernetes-Project-using-AWS-EKS-with-Terraform-Jenkins-and-ArgoCD) — Terraform, Jenkins and ArgoCD pipeline with security checks.
+- 🏆 GitHub achievements so far: **Pull Shark ×2**, **Pair Extraordinaire**, **Quickdraw** and **YOLO** — earned through merged pull requests and collaboration.
+
+I ship small, real improvements regularly: docs, accessibility, SEO and reliability fixes across my own projects.
+
 ## 📬 Let's connect
 
-Currently DevOps Engineer @ **Sigma Solve** + building **BreezeStay** — open to DevOps · Platform · SRE conversations: **AWS · Kubernetes · Terraform · AI/LLM infrastructure · startup infrastructure**
+Currently a DevOps Engineer + building **BreezeStay** — open to DevOps · Platform · SRE conversations: **AWS · Kubernetes · Terraform · AI/LLM infrastructure · startup infrastructure**
 
 [![BreezeStay](https://img.shields.io/badge/🏡_BreezeStay-breezestay.in-7a4a00?style=for-the-badge&logoColor=white)](https://breezestay.in)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-b4410a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jigyasusinghchouhan.github.io)
