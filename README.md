@@ -73,7 +73,7 @@ Zero-brokerage, **owner-authorised** rentals — flats, rooms, PGs and flatmate 
 name      : Jigyasu Singh Chouhan
 title     : DevOps Engineer | Platform Engineer | SRE
 location  : Pune, India
-current   : DevOps Engineer @ Sigma Solve (Dec 2026 – Present, rejoined)
+current   : DevOps Engineer @ Sigma Solve (Dec 2026 – Present)
             Founder & Sole Engineer @ BreezeStay (independent)
 previous  : Associate DevOps Engineer @ Rootle AI (Nov 2025 – Dec 2026)
 open_to   : DevOps · Platform · SRE conversations (Pune · Ahmedabad · Bangalore · Remote)
@@ -91,7 +91,7 @@ philosophy:
 
 I build and operate the infrastructure that keeps production systems running: CI/CD pipelines, AWS and hybrid environments, and GPU-backed AI workloads.
 
-I rejoined **Sigma Solve** as a DevOps Engineer in December 2026 — back where my DevOps career started in Nov 2023. Before that, until December 2026, I worked at **Rootle AI** as an Associate DevOps Engineer — cloud and hybrid infrastructure (18+ production and 10+ staging servers), self-hosted vLLM inference, and Jenkins / GitHub Actions automation. Before that, at **Vrinsoft** and **Sigma Solve**, I owned DevOps for 10+ production stacks across Python, Node.js, .NET, PHP/Laravel and WordPress.
+I am a DevOps Engineer at **Sigma Solve** (CI/CD and AWS), working there since December 2026. Before that, until December 2026, I worked at **Rootle AI** as an Associate DevOps Engineer — cloud and hybrid infrastructure (18+ production and 10+ staging servers), self-hosted vLLM inference, and Jenkins / GitHub Actions automation. Before that, at **Vrinsoft** and **Sigma Solve**, I owned DevOps for 10+ production stacks across Python, Node.js, .NET, PHP/Laravel and WordPress.
 
 Independently, I am the **Founder & Sole Engineer of BreezeStay**, and I created **Drishti Enterprise** and **Sutra Monitor**. All three are my own work, built for no employer.
 
@@ -138,7 +138,7 @@ Full case studies: **[jigyasusinghchouhan.github.io/projects.html](https://jigya
 
 <br/>
 
-**Rejoined Sigma Solve** in December 2026 — back where my DevOps career started in Nov 2023.
+DevOps Engineer at **Sigma Solve** since December 2026.
 
 | Area | Scope |
 |---|---|
