@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" role="img" aria-hidden="true">
+  <defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#0891b2"/><stop offset=".55" stop-color="#0d9488"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+  <path d="M0 22 C 150 4, 300 40, 450 22 S 750 4, 900 22 S 1120 38, 1200 22" fill="none" stroke="url(#d)" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 10">
+    <animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path>
+  <circle cx="600" cy="22" r="6" fill="#f59e0b"><animate attributeName="r" values="6;9;6" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>
