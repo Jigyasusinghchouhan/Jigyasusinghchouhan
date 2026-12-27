@@ -6,7 +6,7 @@
   <a href="https://breezestay.in"><img alt="BreezeStay" src="https://img.shields.io/badge/🏡_BreezeStay.in-fbbf24?style=for-the-badge&logoColor=04202e"/></a>
   <a href="https://jigyasusinghchouhan.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=04202e"/></a>
   <a href="https://www.linkedin.com/in/jigyasusinghchouhan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-0b2233?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
+  <a href="mailto:jigyashu2001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/jigyashu2001@gmail.com-2dd4bf?style=for-the-badge&logo=gmail&logoColor=04202e"/></a>
 </p>
 
 <img src="assets/terminal.svg" alt="Animated terminal: whoami, motto, Friday deploy joke, open-to-work status" width="88%"/>
@@ -99,7 +99,7 @@ Independently, I am the **Founder & Sole Engineer of BreezeStay**, and I created
 <div align="center">
 
 **☁️ Cloud**<br/>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)<br/>
 `EC2` `ECS` `EKS` `S3` `RDS` `ALB` `VPC` `IAM` `Route53` `CloudWatch` `CloudFront` `DynamoDB` `Azure DevOps`
@@ -231,7 +231,7 @@ Currently DevOps Engineer @ **Sigma Solve** + building **BreezeStay** — open t
 [![BreezeStay](https://img.shields.io/badge/🏡_BreezeStay-breezestay.in-fbbf24?style=for-the-badge&logoColor=04202e)](https://breezestay.in)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=04202e)](https://jigyasusinghchouhan.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasusinghchouhan/)
-[![Email](https://img.shields.io/badge/Email-jigyashu2001@gmail.com-0b2233?style=for-the-badge&logo=gmail&logoColor=22d3ee)](mailto:jigyashu2001@gmail.com)
+[![Email](https://img.shields.io/badge/Email-jigyashu2001@gmail.com-2dd4bf?style=for-the-badge&logo=gmail&logoColor=04202e)](mailto:jigyashu2001@gmail.com)
 
 <sub>Built with YAML, caffeine and a healthy fear of Friday deploys. 🌊</sub>
 
