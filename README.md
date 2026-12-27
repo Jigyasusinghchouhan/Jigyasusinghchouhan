@@ -11,6 +11,13 @@
 
 <p><b>DevOps Engineer · AWS Certified Solutions Architect – Associate · Pune · open to Ahmedabad, Bangalore &amp; remote</b><br/><sub>Portfolio, case studies and resume: <a href="https://jigyasusinghchouhan.github.io">jigyasusinghchouhan.github.io</a></sub></p>
 
+<table>
+  <tr>
+    <td align="center" width="50%"><b>🟢 Working now</b><br/>DevOps Engineer at <b>Sigma Solve</b><br/><sub>Dec 2026 – Present</sub></td>
+    <td align="center" width="50%"><b>🏡 Building</b><br/>Founder &amp; Sole Engineer of <b>BreezeStay</b><br/><sub>independent, own product</sub></td>
+  </tr>
+</table>
+
 <img src="assets/terminal.svg" alt="Animated terminal: whoami, motto, Friday deploy joke, open-to-work status" width="88%"/>
 
 <sub>Loading personality.exe … 100% (the other 0% is coffee ☕)</sub>
